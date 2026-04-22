@@ -1,0 +1,70 @@
+﻿Yauheni Sheima
+QA Automation Engineer | SDET | CI/CD | DevOps-aligned QA
+Kraków, Poland | Tel.: +48 572 230 851 | yauhenisheima@gmail.com |
+https://www.linkedin.com/in/yauhei-sheima/ | EU Blue Card valid until 12/2027
+SUMMARY
+  
+
+QA Automation Engineer with 7+ years of experience building reliable, scalable, and infrastructure-aware test systems across UI and API layers.
+I bring a DevOps mindset to quality engineering, integrating automation into CI/CD pipelines, designing reproducible test environments, and enabling fast, actionable feedback for development teams.
+Experienced in end-to-end automation: from UI testing (Playwright, Selenium) to API validation (Postman/Newman), with strong focus on pipeline-driven quality in Azure DevOps environments.
+Skilled in troubleshooting complex systems, building custom tooling, and aligning testing with real-world infrastructure and deployment workflows.
+Proficient in C#, TypeScript/JavaScript, with hands-on Python and Java experience.
+CORE SKILLS
+  
+
+
+Automation: UI & API automation (Playwright, Selenium, FlaUI, Power Automate, Leapwork); 
+C#, TypeScript, JavaScript; basic Python (PyTest), Java; API testing (Postman/Newman); NUnit; BDD (Gherkin/Cucumber – basic exposure); test management (TestRail).
+CI/CD: TeamCity, Azure DevOps, Jenkins; YAML pipelines; environment parameterization; release automation.
+DevOps & infra: PowerShell (advanced), Bash (basic), Bicep; Docker/Kubernetes; Linux (daily usage), Windows; VMs/AD/SQL.
+Observability & debugging: Grafana, Prometheus, Azure Monitoring; Wireshark, Fiddler, browser DevTools.
+PROFESSIONAL EXPERIENCE
+  
+
+Definely                        Kraków, Poland
+Definely delivers AI tools for lawyers. In Word.
+QA Automation Engineer | 06/2025 - 03/2026
+* Owned UI + API automation: reorganized API suites with clear ownership and guarded checks in TeamCity (~60% coverage).
+* Improved overall delivery feedback loop by combining API-driven setup with UI automation, reducing time-to-validation and increasing deployment confidence; reduced scenario runtime from >5 minutes to ~1 minute and improved stability.
+* Managed test cases and reporting in TestRail, increasing coverage visibility and traceability across CI pipelines.
+* Improved CI signal and cost: reduced log volume ~150x (1.69 GB -> 11 MB) and increased checks 117 -> 199 at the same runtime.
+* Implemented Slack reporting with deep links to pipeline/flow results, speeding up triage and routing failures to owners.
+Leapwork                                   Kraków, Poland
+Build, manage, maintain, and analyze complex data driven testing across all your apps, including AI apps.
+Tester, DevOps Engineer 11/2021 – 03/2025
+* Automated cloud infrastructure and RBAC using PowerShell, Bicep, and YAML, enabling reproducible test environments across multiple stages.  
+* Integrated test environments and automation workflows into CI/CD pipelines, improving deployment reliability and feedback speed.  
+* Designed and maintained reusable deployment modules to support test automation and release processes.  
+* Implemented WAF/firewall configurations and security controls, improving system resilience and environment stability.  
+* Supported release automation and collaborated with QA and engineering teams to ensure smooth delivery cycles.  
+* Worked extensively in Linux and Windows environments for deployment, troubleshooting, and automation tasks.  
+Leapwork                                    Minsk, Belarus
+Build, manage, maintain, and analyze complex data driven testing across all your apps, including AI apps.
+Tester, DevOps Engineer 11/2018 – 11/2021
+* Built and executed automated API test suites (Postman/Newman) integrated into CI/CD pipelines, improving regression coverage and release confidence.  
+* Automated execution of test scenarios across local and VM environments using PowerShell and custom tooling.  
+* Developed Docker/Kubernetes-based services to support scalable test environments and internal tooling.  
+* Designed CI/CD pipelines in Azure DevOps to automate build, test, and deployment workflows.  
+* Wrote and maintained automation scripts (PowerShell, basic Bash) for environment setup, test execution, and infrastructure tasks.  
+* Created monitoring and alerting solutions (WPF dashboard + Discord webhooks) for real-time feedback on automation runs.  
+* Optimized build and test execution processes, reducing execution time and improving developer productivity.  
+* Configured infrastructure components (VMs, Active Directory, SQL, proxies), ensuring stable and production-like test environments.  
+* Collaborated in Agile/Scrum teams, contributing to defect resolution, system improvements, and quality processes.  
+EPAM Systems                                    Minsk, Belarus
+Specializes in software engineering services, digital platform engineering, and digital product design.
+Tester (Automation in .NET) 09/2017 – 11/2018
+* Maintained regression automation (Java + C#/.NET, Selenium WebDriver, NUnit) executed through Jenkins; contributed to automation frameworks and documentation for enterprise clients.
+
+
+EDUCATION 
+  
+
+Belarusian State University of Informatics and Radioelectronics                                         Minsk, Belarus
+Top 1 IT University in Belarus
+Bachelor of Science (B.Sc.) in Digital Economy 09/2013 – 05/2017
+
+
+
+
+*I agree to the processing of personal data provided in this document for realising the recruitment process pursuant to the Personal Data Protection Act of 10 May 2018 (Journal of Laws 2018, item 1000) and in agreement with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation).
