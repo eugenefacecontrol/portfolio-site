@@ -1,267 +1,817 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Yauheni Sheima — QA Automation Engineer</title>
-    <meta
-      name="description"
-      content="QA Automation Engineer portfolio: Playwright, C#, CI/CD, DevOps-aligned QA, API automation, infrastructure-aware quality engineering."
-    />
-    <meta name="theme-color" content="#0b1020" />
-    <meta property="og:title" content="Yauheni Sheima — QA Automation Engineer" />
-    <meta
-      property="og:description"
-      content="Automation-first portfolio with experience timeline, skill map, and interactive graph view."
-    />
-    <meta property="og:type" content="website" />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="topbar">
-        <a class="brand" href="#hero">YS</a>
-        <nav class="nav">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#experience">Experience</a>
-          <a href="#graph">Graph</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yauheni Sheima — QA Automation Engineer</title>
+  <meta name="description" content="QA Automation Engineer with DevOps mindset. UI/API automation, CI/CD, Azure DevOps, PowerShell, Docker, Kubernetes." />
+  <style>
+    :root {
+      --navy: #0a192f;
+      --light-navy: #112240;
+      --lightest-navy: #233554;
+      --slate: #8892b0;
+      --light-slate: #a8b2d1;
+      --lightest-slate: #ccd6f6;
+      --white: #e6f1ff;
+      --green: #64ffda;
+      --green-tint: rgba(100, 255, 218, 0.1);
+      --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "SF Mono", "Fira Code", "Fira Mono", Consolas, monospace;
+      --fz-xs: 13px;
+      --fz-sm: 14px;
+      --fz-md: 16px;
+      --fz-lg: 18px;
+      --fz-xl: 20px;
+      --fz-heading: clamp(40px, 8vw, 80px);
+      --border-radius: 4px;
+      --transition: 180ms ease;
+    }
 
-      <main>
-        <section id="hero" class="hero panel">
-          <div class="hero-copy">
-            <p class="eyebrow">QA Automation Engineer · SDET · CI/CD · DevOps-aligned QA</p>
-            <h1>Building fast, reliable quality systems for products that move quickly.</h1>
-            <p class="lede">
-              I design automation that fits real delivery pipelines: UI and API checks, reproducible
-              environments, actionable CI feedback, and tooling that helps teams ship with less noise.
-            </p>
-            <div class="hero-actions">
-              <a class="button primary" href="#graph">Explore graph view</a>
-              <a class="button" href="#experience">See experience</a>
-            </div>
-          </div>
-          <div class="hero-card glass">
-            <div class="metric">
-              <span class="metric-value">7+</span>
-              <span class="metric-label">years in QA & automation</span>
-            </div>
-            <div class="metric">
-              <span class="metric-value">117 → 199</span>
-              <span class="metric-label">checks at same runtime</span>
-            </div>
-            <div class="metric">
-              <span class="metric-value">1.69 GB → 11 MB</span>
-              <span class="metric-label">CI log volume reduced</span>
-            </div>
-            <div class="metric">
-              <span class="metric-value">5m+ → ~1m</span>
-              <span class="metric-label">scenario runtime improvement</span>
-            </div>
-          </div>
-        </section>
+    * {
+      box-sizing: border-box;
+    }
 
-        <section id="about" class="panel split">
-          <div>
-            <p class="section-kicker">About</p>
-            <h2>Infrastructure-aware quality engineering, not just test automation.</h2>
-          </div>
-          <div class="stack">
-            <p>
-              I’m a Kraków-based QA Automation Engineer focused on building reliable, scalable test
-              systems across UI and API layers. My strongest stack is Playwright, Selenium, FlaUI,
-              C#, TypeScript/JavaScript, Postman/Newman, and CI/CD tooling around Azure DevOps,
-              TeamCity, and Jenkins.
-            </p>
-            <p>
-              The angle I care about most is practical quality ownership: designing automation that
-              respects deployment workflows, environment constraints, debugging reality, and team
-              feedback loops. I like reducing noise, speeding up validation, and making failures
-              easier to understand.
-            </p>
-          </div>
-        </section>
+    html {
+      scroll-behavior: smooth;
+    }
 
-        <section id="skills" class="panel">
-          <div class="section-head">
-            <div>
-              <p class="section-kicker">Skills</p>
-              <h2>Capability map</h2>
-            </div>
-            <p class="section-note">A compact view of what I actually use to ship quality.</p>
-          </div>
-          <div class="skill-grid">
-            <article class="skill-card glass">
-              <h3>Automation</h3>
-              <ul>
-                <li>Playwright</li>
-                <li>Selenium</li>
-                <li>FlaUI</li>
-                <li>Postman / Newman</li>
-                <li>NUnit</li>
-                <li>Power Automate</li>
-              </ul>
-            </article>
-            <article class="skill-card glass">
-              <h3>Languages</h3>
-              <ul>
-                <li>C#</li>
-                <li>TypeScript / JavaScript</li>
-                <li>PowerShell</li>
-                <li>Python</li>
-                <li>Java</li>
-                <li>Bash</li>
-              </ul>
-            </article>
-            <article class="skill-card glass">
-              <h3>CI/CD</h3>
-              <ul>
-                <li>Azure DevOps</li>
-                <li>TeamCity</li>
-                <li>Jenkins</li>
-                <li>YAML pipelines</li>
-                <li>Release automation</li>
-                <li>Environment parameterization</li>
-              </ul>
-            </article>
-            <article class="skill-card glass">
-              <h3>Infra & debugging</h3>
-              <ul>
-                <li>Docker / Kubernetes</li>
-                <li>Bicep</li>
-                <li>Linux / Windows</li>
-                <li>Grafana / Prometheus</li>
-                <li>Azure Monitoring</li>
-                <li>Wireshark / Fiddler / DevTools</li>
-              </ul>
-            </article>
-          </div>
-        </section>
+    body {
+      margin: 0;
+      background: var(--navy);
+      color: var(--slate);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      counter-reset: section;
+    }
 
-        <section id="experience" class="panel">
-          <div class="section-head">
-            <div>
-              <p class="section-kicker">Experience</p>
-              <h2>Selected timeline</h2>
-            </div>
-            <p class="section-note">A progression from automation contributor to quality systems builder.</p>
-          </div>
-          <div class="timeline">
-            <article class="timeline-item glass">
-              <div class="timeline-meta">
-                <span>2025 — 2026</span>
-                <span>Kraków</span>
-              </div>
-              <h3>QA Automation Engineer · Definely</h3>
-              <p>
-                Reorganized UI and API automation with clearer ownership and guarded checks in
-                TeamCity. Improved signal quality, reduced noise, accelerated scenario runtime, and
-                added Slack reporting with deep links for faster triage.
-              </p>
-            </article>
-            <article class="timeline-item glass">
-              <div class="timeline-meta">
-                <span>2021 — 2025</span>
-                <span>Kraków</span>
-              </div>
-              <h3>Tester, DevOps Engineer · Leapwork</h3>
-              <p>
-                Automated cloud infrastructure and RBAC, built reproducible test environments,
-                integrated automation workflows into CI/CD, and supported release automation across
-                Linux and Windows environments.
-              </p>
-            </article>
-            <article class="timeline-item glass">
-              <div class="timeline-meta">
-                <span>2018 — 2021</span>
-                <span>Minsk</span>
-              </div>
-              <h3>Tester, DevOps Engineer · Leapwork</h3>
-              <p>
-                Built API test suites, PowerShell tooling, Docker/Kubernetes services, and monitoring
-                solutions for test execution. Focused on stable production-like environments and fast
-                regression feedback.
-              </p>
-            </article>
-            <article class="timeline-item glass">
-              <div class="timeline-meta">
-                <span>2017 — 2018</span>
-                <span>Minsk</span>
-              </div>
-              <h3>Tester (Automation in .NET) · EPAM Systems</h3>
-              <p>
-                Maintained regression automation in Java and C#/.NET with Selenium WebDriver, NUnit,
-                and Jenkins for enterprise-grade client projects.
-              </p>
-            </article>
-          </div>
-        </section>
+    ::selection {
+      background: var(--lightest-navy);
+      color: var(--lightest-slate);
+    }
 
-        <section class="panel two-up">
-          <article class="glass note-card">
-            <p class="section-kicker">Strengths</p>
-            <h2>What I bring to a team</h2>
-            <ul class="dense-list">
-              <li>Automation that reflects real delivery constraints, not demo conditions.</li>
-              <li>Strong debugging habits across product, network, infra, and pipeline layers.</li>
-              <li>Clean CI feedback loops that reduce noise and improve ownership.</li>
-              <li>Comfort bridging QA, DevOps, and release process concerns.</li>
-            </ul>
-          </article>
-          <article class="glass note-card">
-            <p class="section-kicker">Focus</p>
-            <h2>What I want this portfolio to show</h2>
-            <ul class="dense-list">
-              <li>I am more than a keyword list — I connect tooling, systems, and outcomes.</li>
-              <li>I care about speed, clarity, and maintainability.</li>
-              <li>I optimize the way quality work is delivered, not just how tests are written.</li>
-              <li>The graph below makes those connections visible.</li>
-            </ul>
-          </article>
-        </section>
+    a {
+      color: var(--green);
+      text-decoration: none;
+    }
 
-        <section id="graph" class="panel graph-section">
-          <div class="section-head graph-head">
-            <div>
-              <p class="section-kicker">Graph</p>
-              <h2>Obsidian-style skill graph</h2>
-            </div>
-            <div class="graph-controls">
-              <button class="button small active" data-filter="all">All</button>
-              <button class="button small" data-filter="skills">Skills</button>
-              <button class="button small" data-filter="companies">Companies</button>
-              <button class="button small" data-filter="tools">Tools</button>
-            </div>
-          </div>
-          <div class="graph-layout">
-            <svg id="graph-svg" viewBox="0 0 900 560" role="img" aria-label="Interactive portfolio graph"></svg>
-            <aside class="graph-panel glass" id="graph-panel">
-              <p class="graph-panel-label">Selected node</p>
-              <h3>Quality systems</h3>
-              <p>
-                Click any node to inspect how skills, tools, companies, and delivery concerns connect.
-              </p>
-            </aside>
-          </div>
-        </section>
+    a:hover {
+      color: var(--green);
+    }
 
-        <section id="contact" class="panel contact">
-          <div>
-            <p class="section-kicker">Contact</p>
-            <h2>Open to strong automation and quality engineering roles in Poland / EU.</h2>
-          </div>
-          <div class="contact-links">
-            <a class="contact-link glass" href="mailto:yauhenisheima@gmail.com">yauhenisheima@gmail.com</a>
-            <a class="contact-link glass" href="https://www.linkedin.com/in/yauhei-sheima/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a class="contact-link glass" href="./cv.txt" target="_blank" rel="noreferrer">Raw CV text</a>
-          </div>
-        </section>
-      </main>
+    p {
+      margin: 0 0 15px;
+    }
+
+    header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 100;
+      height: 92px;
+      background: rgba(10, 25, 47, 0.85);
+      backdrop-filter: blur(12px);
+      transition: height var(--transition);
+    }
+
+    nav {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 50px;
+      font-family: var(--font-mono);
+      font-size: var(--fz-xs);
+    }
+
+    .logo {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 2px solid var(--green);
+      color: var(--green);
+      font-weight: 700;
+      clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--lightest-slate);
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--green);
+    }
+
+    .nav-links li {
+      counter-increment: item 1;
+    }
+
+    .nav-links li a::before {
+      content: "0" counter(item) ".";
+      margin-right: 5px;
+      color: var(--green);
+      font-size: var(--fz-xs);
+    }
+
+    .resume-button {
+      color: var(--green) !important;
+      border: 1px solid var(--green);
+      border-radius: var(--border-radius);
+      padding: 0.75rem 1rem;
+      margin-left: 8px;
+    }
+
+    .resume-button::before {
+      display: none;
+    }
+
+    .resume-button:hover {
+      background: var(--green-tint);
+    }
+
+    main {
+      padding: 0 150px;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 100px 0;
+    }
+
+    .hero {
+      min-height: 100vh;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .hero .overline {
+      margin: 0 0 24px 4px;
+      color: var(--green);
+      font-family: var(--font-mono);
+      font-size: clamp(var(--fz-sm), 5vw, var(--fz-md));
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-weight: 700;
+      color: var(--lightest-slate);
+      line-height: 1.1;
+    }
+
+    .big-heading {
+      font-size: var(--fz-heading);
+      letter-spacing: -0.04em;
+    }
+
+    .big-heading.muted {
+      color: var(--slate);
+      margin-top: 8px;
+    }
+
+    .hero-text {
+      max-width: 620px;
+      margin-top: 28px;
+      font-size: var(--fz-lg);
+    }
+
+    .hero-cta {
+      margin-top: 48px;
+    }
+
+    .button {
+      display: inline-block;
+      border: 1px solid var(--green);
+      border-radius: var(--border-radius);
+      padding: 1.1rem 1.45rem;
+      color: var(--green);
+      font-family: var(--font-mono);
+      font-size: var(--fz-sm);
+      transition: background var(--transition), transform var(--transition);
+    }
+
+    .button:hover {
+      background: var(--green-tint);
+      transform: translateY(-2px);
+    }
+
+    .numbered-heading {
+      display: flex;
+      align-items: center;
+      position: relative;
+      margin: 10px 0 40px;
+      width: 100%;
+      white-space: nowrap;
+      font-size: clamp(26px, 5vw, 32px);
+    }
+
+    .numbered-heading::before {
+      counter-increment: section;
+      content: "0" counter(section) ".";
+      margin-right: 10px;
+      color: var(--green);
+      font-family: var(--font-mono);
+      font-size: clamp(var(--fz-md), 3vw, var(--fz-xl));
+      font-weight: 400;
+    }
+
+    .numbered-heading::after {
+      content: "";
+      display: block;
+      position: relative;
+      top: 1px;
+      width: 300px;
+      height: 1px;
+      margin-left: 20px;
+      background: var(--lightest-navy);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 3fr 2fr;
+      gap: 50px;
+    }
+
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(140px, 200px));
+      gap: 0 10px;
+      padding: 0;
+      margin: 20px 0 0;
+      overflow: hidden;
+      list-style: none;
+    }
+
+    .skills-list li {
+      position: relative;
+      margin-bottom: 10px;
+      padding-left: 20px;
+      font-family: var(--font-mono);
+      font-size: var(--fz-xs);
+    }
+
+    .skills-list li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-size: var(--fz-sm);
+      line-height: 12px;
+    }
+
+    .portrait {
+      position: relative;
+      max-width: 300px;
+      margin: 0 auto;
+    }
+
+    .portrait-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1;
+      border-radius: var(--border-radius);
+      background: linear-gradient(135deg, var(--green), #57cbff);
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+      font-family: var(--font-mono);
+      font-size: 58px;
+      font-weight: 800;
+      filter: grayscale(35%) contrast(1);
+    }
+
+    .portrait::after {
+      content: "";
+      position: absolute;
+      inset: 18px -18px -18px 18px;
+      border: 2px solid var(--green);
+      border-radius: var(--border-radius);
+      z-index: -1;
+      transition: transform var(--transition);
+    }
+
+    .portrait:hover::after {
+      transform: translate(4px, 4px);
+    }
+
+    .experience-list {
+      display: grid;
+      gap: 28px;
+    }
+
+    .job {
+      display: grid;
+      grid-template-columns: 170px 1fr;
+      gap: 24px;
+    }
+
+    .job-date {
+      color: var(--green);
+      font-family: var(--font-mono);
+      font-size: var(--fz-xs);
+      padding-top: 4px;
+    }
+
+    .job h3 {
+      font-size: 22px;
+      margin-bottom: 4px;
+    }
+
+    .job .company {
+      color: var(--green);
+    }
+
+    .job ul {
+      margin: 16px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .job li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 10px;
+    }
+
+    .job li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: var(--green);
+    }
+
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin-top: 18px;
+      padding: 0;
+      list-style: none;
+      color: var(--slate);
+      font-family: var(--font-mono);
+      font-size: var(--fz-xs);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .project-card {
+      position: relative;
+      cursor: default;
+      background: var(--light-navy);
+      border-radius: var(--border-radius);
+      padding: 2rem 1.75rem;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .project-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
+    }
+
+    .folder {
+      color: var(--green);
+      font-size: 34px;
+      line-height: 1;
+    }
+
+    .project-links {
+      display: flex;
+      gap: 14px;
+      color: var(--light-slate);
+      font-family: var(--font-mono);
+      font-size: var(--fz-sm);
+    }
+
+    .project-card h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: var(--light-slate);
+      font-size: var(--fz-md);
+    }
+
+    .contact {
+      max-width: 640px;
+      text-align: center;
+    }
+
+    .contact .numbered-heading {
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: var(--fz-md);
+      color: var(--green);
+    }
+
+    .contact .numbered-heading::before {
+      font-size: var(--fz-md);
+    }
+
+    .contact .numbered-heading::after {
+      display: none;
+    }
+
+    .contact h2 {
+      font-size: clamp(40px, 5vw, 60px);
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      margin-bottom: 42px;
+    }
+
+    .side {
+      position: fixed;
+      bottom: 0;
+      z-index: 10;
+      color: var(--light-slate);
+    }
+
+    .side.left {
+      left: 40px;
+    }
+
+    .side.right {
+      right: 40px;
+    }
+
+    .social-list,
+    .email-link {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .social-list::after,
+    .email-link::after {
+      content: "";
+      display: block;
+      width: 1px;
+      height: 90px;
+      margin: 0 auto;
+      background: var(--light-slate);
+    }
+
+    .social-list a {
+      color: var(--light-slate);
+      font-family: var(--font-mono);
+      font-size: var(--fz-xs);
+      writing-mode: vertical-rl;
+      transition: color var(--transition), transform var(--transition);
+    }
+
+    .side.left .social-list a {
+      writing-mode: initial;
+    }
+
+    .social-list a:hover,
+    .email-link a:hover {
+      color: var(--green);
+      transform: translateY(-3px);
+    }
+
+    .email-link a {
+      margin: 20px auto;
+      padding: 10px;
+      color: var(--light-slate);
+      font-family: var(--font-mono);
+      font-size: var(--fz-xs);
+      letter-spacing: 0.1em;
+      writing-mode: vertical-rl;
+      transition: color var(--transition), transform var(--transition);
+    }
+
+    footer {
+      padding: 24px;
+      text-align: center;
+      color: var(--slate);
+      font-family: var(--font-mono);
+      font-size: var(--fz-xs);
+    }
+
+    @media (max-width: 1080px) {
+      main {
+        padding: 0 100px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      main {
+        padding: 0 50px;
+      }
+
+      .side {
+        display: none;
+      }
+
+      .about-grid,
+      .job,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait {
+        margin: 40px 0 0;
+      }
+
+      nav {
+        padding: 0 28px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 0 25px;
+      }
+
+      section {
+        padding: 80px 0;
+      }
+
+      header {
+        height: 72px;
+      }
+
+      nav {
+        padding: 0 20px;
+      }
+
+      .numbered-heading::after {
+        width: 100%;
+      }
+
+      .hero-text {
+        font-size: var(--fz-md);
+      }
+
+      .skills-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="#" aria-label="Home">YS</a>
+      <ol class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="resume-button" href="#contact">Hire me</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <div class="side left" aria-hidden="true">
+    <ul class="social-list">
+      <li><a href="https://github.com/" target="_blank" rel="noreferrer">GH</a></li>
+      <li><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">IN</a></li>
+      <li><a href="#projects">Work</a></li>
+    </ul>
+  </div>
+
+  <div class="side right" aria-hidden="true">
+    <div class="email-link">
+      <a href="mailto:yauheni.sheima@example.com">yauheni.sheima@example.com</a>
     </div>
+  </div>
 
-    <script src="./script.js"></script>
-  </body>
+  <main>
+    <section class="hero">
+      <p class="overline">Hi, my name is</p>
+      <h1 class="big-heading">Yauheni Sheima.</h1>
+      <h2 class="big-heading muted">I automate quality systems.</h2>
+      <p class="hero-text">
+        I’m a QA Automation Engineer with a DevOps mindset, focused on building fast, reliable
+        UI/API automation and CI/CD feedback loops. I like turning repetitive QA work into tools,
+        pipelines, scripts, and clear signals for engineering teams.
+      </p>
+      <div class="hero-cta">
+        <a class="button" href="#projects">Check out my work</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="numbered-heading">About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            I specialize in automation that goes beyond “tests that run”. My focus is building
+            test systems that are stable, easy to debug, integrated into CI/CD, and useful for
+            real engineering decisions.
+          </p>
+          <p>
+            I’ve worked across QA Automation and DevOps: Playwright, Selenium, API testing,
+            Azure DevOps, TeamCity, PowerShell, Bicep, Docker, Kubernetes, observability,
+            and infrastructure-aware test environments.
+          </p>
+          <p>
+            Recently I’ve been especially interested in AI-assisted automation, agent workflows,
+            and small internal tools that remove boring manual steps from daily engineering work.
+          </p>
+
+          <ul class="skills-list">
+            <li>Playwright</li>
+            <li>TypeScript</li>
+            <li>API Testing</li>
+            <li>Postman/Newman</li>
+            <li>Azure DevOps</li>
+            <li>TeamCity</li>
+            <li>PowerShell</li>
+            <li>Docker/Kubernetes</li>
+          </ul>
+        </div>
+
+        <div class="portrait">
+          <div class="portrait-box">YS</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="numbered-heading">Where I’ve Worked</h2>
+      <div class="experience-list">
+        <article class="job">
+          <div class="job-date">2023 — Present</div>
+          <div>
+            <h3>QA Automation Engineer <span class="company">@ Product Engineering</span></h3>
+            <ul>
+              <li>Built UI automation with API-driven preconditions to reduce scenario runtime from more than 5 minutes to about 1 minute.</li>
+              <li>Improved CI feedback by making failures easier to triage and route to the right owners.</li>
+              <li>Worked with Playwright, API checks, browser DevTools, pipeline reporting, and debugging workflows.</li>
+            </ul>
+            <ul class="tech-list">
+              <li>Playwright</li>
+              <li>TypeScript</li>
+              <li>API</li>
+              <li>TeamCity</li>
+              <li>Slack Reporting</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job-date">2020 — 2023</div>
+          <div>
+            <h3>DevOps / Automation Engineer <span class="company">@ Cloud & CI/CD</span></h3>
+            <ul>
+              <li>Worked on infrastructure automation, release flows, CI/CD optimization, and environment provisioning.</li>
+              <li>Used Azure DevOps, PowerShell, Bicep, YAML pipelines, Docker, Kubernetes, and monitoring tools.</li>
+              <li>Reduced CI noise and improved signal quality, including a major log volume reduction of about 150×.</li>
+            </ul>
+            <ul class="tech-list">
+              <li>Azure DevOps</li>
+              <li>PowerShell</li>
+              <li>Bicep</li>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+              <li>Grafana</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job-date">Earlier</div>
+          <div>
+            <h3>QA Engineer <span class="company">@ Manual + Automation</span></h3>
+            <ul>
+              <li>Worked with test design, regression, exploratory testing, UI checks, API checks, and release validation.</li>
+              <li>Developed a strong debugging mindset by combining QA, product knowledge, and engineering investigation.</li>
+            </ul>
+            <ul class="tech-list">
+              <li>QA</li>
+              <li>Selenium</li>
+              <li>C#</li>
+              <li>SQL</li>
+              <li>Postman</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="numbered-heading">Some Things I’ve Built</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <div class="folder">▱</div>
+            <div class="project-links">case study</div>
+          </div>
+          <h3>Playwright Automation Architecture</h3>
+          <p>
+            UI automation approach with API-driven preconditions, reusable flows, stable selectors,
+            and faster scenario execution.
+          </p>
+          <ul class="tech-list">
+            <li>Playwright</li>
+            <li>TypeScript</li>
+            <li>API</li>
+            <li>CI/CD</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="folder">▱</div>
+            <div class="project-links">internal tool</div>
+          </div>
+          <h3>CI Signal & Log Optimization</h3>
+          <p>
+            Reduced noisy logs, improved check visibility, and helped teams understand automation
+            results faster.
+          </p>
+          <ul class="tech-list">
+            <li>TeamCity</li>
+            <li>PowerShell</li>
+            <li>Reporting</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="folder">▱</div>
+            <div class="project-links">automation</div>
+          </div>
+          <h3>Slack Automation Reports</h3>
+          <p>
+            Reports with deep links to pipelines and test results, making triage and ownership
+            clearer for distributed teams.
+          </p>
+          <ul class="tech-list">
+            <li>Slack</li>
+            <li>CI/CD</li>
+            <li>API</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="folder">▱</div>
+            <div class="project-links">experiment</div>
+          </div>
+          <h3>Personal Automation Lab</h3>
+          <p>
+            Browser extensions, iPhone Shortcuts, Obsidian workflows, CLI helpers, and AI-agent
+            experiments for everyday automation.
+          </p>
+          <ul class="tech-list">
+            <li>JavaScript</li>
+            <li>Shortcuts</li>
+            <li>Obsidian</li>
+            <li>AI Agents</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="numbered-heading">What’s Next?</h2>
+      <h2>Get In Touch</h2>
+      <p>
+        I’m open to QA Automation / SDET roles where automation, CI/CD, debugging, and engineering
+        ownership actually matter. Replace the placeholder links with your real contacts before publishing.
+      </p>
+      <a class="button" href="mailto:yauheni.sheima@example.com">Say Hello</a>
+    </section>
+  </main>
+
+  <footer>
+    Built by Yauheni Sheima · Inspired by clean developer portfolios
+  </footer>
+</body>
 </html>
